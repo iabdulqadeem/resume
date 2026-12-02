@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Qadeem Arif | ERP Functional Consultant, Odoo Implementation &amp; Business Analysis</title>
+  <meta name="description" content="Qadeem Arif is an ERP Functional Consultant and Software Engineering graduate specialising in Odoo implementation, business process analysis and enterprise workflow design. Based in Quetta, Pakistan.">
+  <meta name="author" content="Qadeem Arif">
+  <meta name="theme-color" content="#101820" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#F4F5F7" media="(prefers-color-scheme: light)">
+
+  <!-- EDIT: replace https://your-domain.example/ with your live site address once deployed -->
+  <link rel="canonical" href="https://your-domain.example/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Qadeem Arif | ERP Functional Consultant">
+  <meta property="og:description" content="Odoo implementation, business analysis and enterprise workflow design. I bridge the gap between business requirements and technical solutions.">
+  <meta property="og:url" content="https://your-domain.example/">
+  <meta property="og:image" content="https://your-domain.example/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <!-- Applies the saved theme before first paint, so there is no flash -->
+  <script>
+    (function () {
+      var root = document.documentElement, theme;
+      try { theme = localStorage.getItem("theme"); } catch (e) {}
+      if (theme !== "light" && theme !== "dark") {
+        theme = window.matchMedia && matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+      }
+      root.setAttribute("data-theme", theme);
+      root.classList.add("js");
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Qadeem Arif",
+    "jobTitle": "ERP Functional Consultant",
+    "description": "ERP Functional Consultant specialising in Odoo implementation, business analysis and enterprise workflow design.",
+    "address": { "@type": "PostalAddress", "addressLocality": "Quetta", "addressCountry": "PK" },
+    "alumniOf": "Balochistan University of IT, Engineering & Management Sciences (BUITEMS)",
+    "worksFor": { "@type": "Organization", "name": "DHA Quetta" }
+  }
+  </script>
+</head>
+
+<body>
+  <!-- Icon sprite (Lucide, ISC licence). Reused with <use href="#i-name"> -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2m-7.07-15.07 1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></symbol>
+      <symbol id="i-moon" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 12h16M4 6h16M4 18h16"/></symbol>
+      <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+      <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+      <symbol id="i-up" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></symbol>
+      <symbol id="i-right" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+      <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+      <symbol id="i-github" viewBox="0 0 24 24"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></symbol>
+      <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></symbol>
+      <symbol id="i-database" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></symbol>
+      <symbol id="i-workflow" viewBox="0 0 24 24"><rect width="8" height="8" x="3" y="3" rx="2"/><path d="M7 11v4a2 2 0 0 0 2 2h4"/><rect width="8" height="8" x="13" y="13" rx="2"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><rect width="8" height="4" x="8" y="2" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></symbol>
+      <symbol id="i-code" viewBox="0 0 24 24"><path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/></symbol>
+    </defs>
+  </svg>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="#home" aria-label="Qadeem Arif, back to top">
+        <!--
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <path d="M5 21c5 0 6-10 11-10s6 10 11 10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="5" cy="21" r="3" class="mk-a"/><circle cx="27" cy="21" r="3" class="mk-b"/><circle cx="16" cy="11" r="3" fill="currentColor"/>
+        </svg>
+        -->
+        <span>Qadeem Arif</span>
+      </a>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#home" data-nav="home">Home</a></li>
+          <li><a href="#about" data-nav="about">About</a></li>
+          <li><a href="#expertise" data-nav="expertise">Expertise</a></li>
+          <li><a href="#experience" data-nav="experience">Experience</a></li>
+          <li><a href="#projects" data-nav="projects">Projects</a></li>
+          <li><a href="#contact" data-nav="contact">Contact</a></li>
+        </ul>
+        <!--
+        <a class="btn btn-primary btn-sm nav-cv" href="assets/Qadeem-Arif-CV.pdf" data-link="cv" download="Qadeem-Arif-CV.pdf">
+          <svg class="ico" aria-hidden="true"><use href="#i-download"/></svg> Download CV
+        </a>
+        -->
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch to light theme">
+          <svg class="ico ico-sun" aria-hidden="true"><use href="#i-sun"/></svg>
+          <svg class="ico ico-moon" aria-hidden="true"><use href="#i-moon"/></svg>
+        </button>
+        <button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primary-nav">
+          <svg class="ico ico-open" aria-hidden="true"><use href="#i-menu"/></svg>
+          <svg class="ico ico-close" aria-hidden="true"><use href="#i-x"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ A. HERO ============ -->
+    <section id="home" class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <!--
+          <ul class="roles" aria-label="Professional focus">
+            <li>ERP Functional Consultant</li>
+            <li>Odoo Implementation</li>
+            <li>Business Analysis</li>
+          </ul> -->
+          <h1 id="hero-title">Turn Complex Businesses Into Intelligent ERP Solutions.</h1>
+          <p class="hero-intro">ERP Consultant and Solutions Engineer specializing in implementation, business process analysis, and enterprise workflow design. Bridging gap between business requirements and technical solutions.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#projects">Explore My Work <svg class="ico" aria-hidden="true"><use href="#i-right"/></svg></a>
+          <!--<a class="btn btn-outline" href="assets/Qadeem-Arif-CV.pdf" data-link="cv" download="Qadeem-Arif-CV.pdf"><svg class="ico" aria-hidden="true"><use href="#i-download"/></svg> Download CV</a>-->  
+            <a class="btn btn-text" href="#contact">Let's Connect</a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <p class="sr-only">Diagram: stakeholders, requirements and approvals on the business side connect through Qadeem to Odoo ORM, QWeb reports and PostgreSQL on the technical side.</p>
+
+          <svg class="wires" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+            <!-- business side → portrait -->
+            <path class="wire biz" d="M30 14 C42 14 38 50 50 50"/>
+            <path class="flow biz" d="M30 14 C42 14 38 50 50 50"/>
+            <path class="wire biz" d="M30 46 C38 46 42 50 50 50"/>
+            <path class="flow biz" d="M30 46 C38 46 42 50 50 50"/>
+            <path class="wire biz" d="M30 80 C42 80 38 50 50 50"/>
+            <path class="flow biz" d="M30 80 C42 80 38 50 50 50"/>
+            <!-- portrait → technical side -->
+            <path class="wire tech" d="M50 50 C62 50 58 22 70 22"/>
+            <path class="flow tech" d="M50 50 C62 50 58 22 70 22"/>
+            <path class="wire tech" d="M50 50 C58 50 62 54 70 54"/>
+            <path class="flow tech" d="M50 50 C58 50 62 54 70 54"/>
+            <path class="wire tech" d="M50 50 C62 50 58 88 70 88"/>
+            <path class="flow tech" d="M50 50 C62 50 58 88 70 88"/>
+          </svg>
+
+          <span class="side-label side-biz" aria-hidden="true">Business</span>
+          <span class="side-label side-tech" aria-hidden="true">Technical</span>
+
+          <span class="node biz" style="--y:14%; --i:1" aria-hidden="true">Stakeholders</span>
+          <span class="node biz" style="--y:46%; --i:2" aria-hidden="true">Requirements</span>
+          <span class="node biz" style="--y:80%; --i:3" aria-hidden="true">Approvals</span>
+          <span class="node tech" style="--y:22%; --i:4" aria-hidden="true">Automation</span>
+          <span class="node tech" style="--y:54%; --i:5" aria-hidden="true">One-Click Reports</span>
+          <span class="node tech" style="--y:88%; --i:6" aria-hidden="true">Efficiency</span>
+
+          <!-- Drop your photo at assets/profile.jpg. Until then the placeholder shows. -->
+          <div class="portrait">
+            <img src="assets/Odoo.png" alt="Portrait of Qadeem Arif" width="400" height="400"
+                 onerror="this.onerror=null;this.src='assets/profile-placeholder.svg'">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ B. ABOUT ============ -->
+    <section id="about" class="section" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="reveal">
+          <h2 id="about-title">Business Complexity into Structured Solutions</h2>
+          <p>I have always been drawn to the way things work — how people, processes and technology come together. Whether developing applications, documenting technical systems, supporting operations or working with enterprises, my focus has remained on finding practical ways to solve real-world problems.</p>
+          <p>My experience spans software development, technical writing, academic ERP operations and enterprise implementation. Each role has strengthened a different part of my approach: analytical thinking, clear communication, process understanding and collaboration. </p>
+          <!--
+          <p>I see ERP as more than software implementation. It is about understanding the organisation behind the system — and making technology work around the way the business needs to operate.</p>
+
+          <ul class="abilities">
+            <li>Understand business requirements</li>
+            <li>Analyse workflows</li>
+            <li>Coordinate technical implementation</li>
+            <li>Deliver functional software solutions</li>
+          </ul>
+          -->
+
+        </div>
+
+        <figure class="about-photo reveal">
+          <img src="assets/Professional Portrait in Charcoal Blazer.png" alt="Qadeem Arif in a charcoal blazer">
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ C. EXPERTISE ============ -->
+    <section id="expertise" class="section" aria-labelledby="expertise-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 id="expertise-title">Expertise and Technologies</h2>
+          <p class="lede">The tools and methods I use to take an ERP project from the first workshop to go-live.</p>
+        </div>
+
+        <div class="skill-grid">
+          <article class="skill-card reveal">
+            <svg class="ico ico-lg" aria-hidden="true"><use href="#i-database"/></svg>
+            <h3>ERP &amp; Odoo</h3>
+            <p>Configuring, extending and securing Odoo for operational and academic organisations.</p>
+            <ul class="tags">
+              <li>Odoo ERP</li><li>Odoo ORM</li><li>Models &amp; Fields</li><li>XML &amp; QWeb Reporting</li><li>Access Control &amp; Security</li><li>Database Queries</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <svg class="ico ico-lg" aria-hidden="true"><use href="#i-workflow"/></svg>
+            <h3>Business Analysis</h3>
+            <p>Turning stakeholder conversations into documented, testable functional requirements.</p>
+            <ul class="tags">
+              <li>Requirements Gathering</li><li>Process Analysis</li><li>Fit-Gap Assessment</li><li>Functional Specifications</li><li>Workflow Design</li><li>Stakeholder Coordination</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <svg class="ico ico-lg" aria-hidden="true"><use href="#i-check"/></svg>
+            <h3>Testing &amp; Implementation</h3>
+            <p>Getting a system accepted by its users, with clean data and people who know how to use it.</p>
+            <ul class="tags">
+              <li>UAT</li><li>Functional Testing</li><li>Defect Tracking</li><li>Data Migration</li><li>Data Validation</li><li>User Training</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <svg class="ico ico-lg" aria-hidden="true"><use href="#i-code"/></svg>
+            <h3>Development</h3>
+            <p>The engineering background that lets me work closely with technical teams.</p>
+            <ul class="tags">
+              <li>Python</li><li>PostgreSQL</li><li>SQL</li><li>JavaScript</li><li>Flask</li><li>Django</li><li>REST API</li><li>Git</li><li>C#/.NET</li><li>React</li><li>Bootstrap</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ F. APPROACH ============ -->
+    <section id="approach" class="section" aria-labelledby="approach-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 id="approach-title">My Approach</h2>
+          <p class="lede">A repeatable path from a business need to a system people actually use.</p>
+        </div>
+
+        <ol class="steps reveal">
+          <li class="step"><span class="step-num">1</span><h3>Discover</h3><p>Understand business requirements.</p></li>
+          <li class="step"><span class="step-num">2</span><h3>Analyse</h3><p>Evaluate existing processes.</p></li>
+          <li class="step"><span class="step-num">3</span><h3>Design</h3><p>Define functional workflows.</p></li>
+          <li class="step"><span class="step-num">4</span><h3>Implement</h3><p>Configure and coordinate development.</p></li>
+          <li class="step"><span class="step-num">5</span><h3>Validate</h3><p>Perform testing and UAT.</p></li>
+          <li class="step"><span class="step-num">6</span><h3>Deliver</h3><p>Support deployment and user adoption.</p></li>
+        </ol>
+      </div>
+    </section>
+
+
+    <!-- ============ D. EXPERIENCE ============ -->
+    <section id="experience" class="section" aria-labelledby="experience-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 id="experience-title">Professional Experience</h2>
+          <p class="lede">Four roles across ERP consulting, ERP support, technical writing and software engineering.</p>
+        </div>
+
+        <ol class="timeline">
+          <!-- DHA Quetta -->
+          <li class="exp current reveal">
+            <p class="exp-date">Aug 2025 - Present</p>
+            <div class="exp-rail" aria-hidden="true"></div>
+            <article class="exp-card">
+              <h3>ERP Consultant</h3>
+              <p class="exp-org">DHA Quetta <span class="exp-meta">Quetta, Pakistan, onsite</span></p>
+              <ul class="tags">
+                <li>Odoo implementation</li><li>Stakeholder engagement</li><li>Workflow analysis</li><li>Property Management</li><li>HR</li><li>Procurement</li><li>Inventory</li><li>Fuel Management</li><li>CRM</li><li>Accounting</li><li>Land Management</li><li>UAT</li><li>Data migration</li><li>Technical coordination</li>
+              </ul>
+              <button class="toggle" type="button" aria-expanded="true" aria-controls="exp-dha"><span>Hide details</span><svg class="ico" aria-hidden="true"><use href="#i-chevron"/></svg></button>
+              <div class="expand" id="exp-dha" data-open="true"><div>
+                <ul class="bullets">
+                  <li>Work with stakeholders across departments to understand operational requirements, document existing processes, and translate business needs into functional ERP workflows and specifications.</li>
+                  <li>Lead implementation activities across Property Management, HR, Procurement &amp; Inventory, Fuel Management, CRM, Accounting and Land Management.</li>
+                  <li>Facilitate process walkthroughs, requirement-validation sessions, demonstrations and user training; prepare implementation documentation, meeting records and sign-off materials.</li>
+                  <li>Plan and perform functional testing and UAT, record defects and change requests, validate fixes, and coordinate outcomes with users and technical teams.</li>
+                  <li>Prepare, migrate and validate data, including spreadsheet-based imports and review of master and transactional records.</li>
+                  <li>Control user access across functional business rules, approval hierarchies, outputs and exception scenarios.</li>
+                </ul>
+              </div></div>
+            </article>
+          </li>
+
+          <!-- NUST -->
+          <li class="exp reveal">
+            <p class="exp-date">Mar 2024 - Jul 2025</p>
+            <div class="exp-rail" aria-hidden="true"></div>
+            <article class="exp-card">
+              <h3>Associate / ERP Support</h3>
+              <p class="exp-org">National University of Sciences &amp; Technology (NUST) <span class="exp-meta">Quetta, Pakistan, onsite</span></p>
+              <ul class="tags">
+                <li>Qalam Odoo ERP</li><li>Student information</li><li>Academic records</li><li>Examination operations</li><li>Data management</li><li>Institutional workflows</li>
+              </ul>
+              <button class="toggle" type="button" aria-expanded="false" aria-controls="exp-nust"><span>Show details</span><svg class="ico" aria-hidden="true"><use href="#i-chevron"/></svg></button>
+              <div class="expand" id="exp-nust" data-open="false"><div>
+                <ul class="bullets">
+                  <li>Supported the NUST Qalam Odoo ERP environment, working with student information, academic records and institutional workflows in a high-volume university setting.</li>
+                  <li>Coordinated examination operations and maintained accurate student and academic records in line with institutional procedures and data-integrity requirements.</li>
+                  <li>Handled ERP data management, record verification and reporting support, coordinating with university stakeholders.</li>
+                </ul>
+              </div></div>
+            </article>
+          </li>
+
+          <!-- Market Pro -->
+          <li class="exp reveal">
+            <p class="exp-date">Mar 2022 - Feb 2024</p>
+            <div class="exp-rail" aria-hidden="true"></div>
+            <article class="exp-card">
+              <h3>Technical Documentation Writer</h3>
+              <p class="exp-org">Market Pro <span class="exp-meta">Lahore, Pakistan, onsite</span></p>
+              <ul class="tags">
+                <li>SaaS content</li><li>API documentation</li><li>Technical writing</li><li>Editorial planning</li><li>Content quality</li>
+              </ul>
+              <button class="toggle" type="button" aria-expanded="false" aria-controls="exp-mp"><span>Show details</span><svg class="ico" aria-hidden="true"><use href="#i-chevron"/></svg></button>
+              <div class="expand" id="exp-mp" data-open="false"><div>
+                <ul class="bullets">
+                  <li>Created technical and marketing content for SaaS clients, including web content, API documentation, product-focused articles and long-form resources.</li>
+                  <li>Reviewed and edited team deliverables for clarity, consistency, technical accuracy and adherence to client requirements.</li>
+                  <li>Supported content planning through editorial calendars, content strategies and performance reporting.</li>
+                </ul>
+              </div></div>
+            </article>
+          </li>
+
+          <!-- My Keddai -->
+          <li class="exp reveal">
+            <p class="exp-date">Jan 2022 - Jul 2022</p>
+            <div class="exp-rail" aria-hidden="true"></div>
+            <article class="exp-card">
+              <h3>Associate Software Engineer</h3>
+              <p class="exp-org">My Keddai <span class="exp-meta">Malaysia, remote</span></p>
+              <ul class="tags">
+                <li>C#/.NET</li><li>React</li><li>Bootstrap</li><li>Functional testing</li><li>Bug identification</li><li>Application enhancements</li>
+              </ul>
+              <button class="toggle" type="button" aria-expanded="false" aria-controls="exp-mk"><span>Show details</span><svg class="ico" aria-hidden="true"><use href="#i-chevron"/></svg></button>
+              <div class="expand" id="exp-mk" data-open="false"><div>
+                <ul class="bullets">
+                  <li>Contributed to web application development using C#/.NET and front-end technologies including React and Bootstrap.</li>
+                  <li>Assisted with functional testing, bug identification and application enhancements in collaboration with the development team.</li>
+                </ul>
+              </div></div>
+            </article>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ E. PROJECTS ============ -->
+    <section id="projects" class="section" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 id="projects-title">Featured projects</h2>
+          <p class="lede">Client systems are confidential, so the visuals below are abstract illustrations of the kind of work involved, not screenshots.</p>
+        </div>
+
+        <div class="project-grid">
+          <!-- 01 -->
+          <article class="project featured reveal">
+            <div class="project-visual" aria-hidden="true">
+              <span class="project-num">01</span>
+              <svg viewBox="0 0 480 240" class="mock" focusable="false">
+                <defs><marker id="arr" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 8 4 0 8z" class="m-arrow"/></marker></defs>
+                <g class="m-line" fill="none" marker-end="url(#arr)">
+                  <path d="M98 62H138"/><path d="M220 62H260"/><path d="M342 62H382"/>
+                </g>
+                <g class="m-dash" fill="none">
+                  <path d="M57 84V150"/><path d="M179 84V150"/><path d="M301 84V150"/><path d="M423 84V150"/>
+                </g>
+                <g class="m-box">
+                  <rect x="16" y="40" width="82" height="44" rx="8" class="m-acc"/><rect x="138" y="40" width="82" height="44" rx="8"/><rect x="260" y="40" width="82" height="44" rx="8"/><rect x="382" y="40" width="82" height="44" rx="8"/>
+                  <rect x="16" y="150" width="82" height="44" rx="8" class="m-tech"/><rect x="138" y="150" width="82" height="44" rx="8" class="m-tech"/><rect x="260" y="150" width="82" height="44" rx="8" class="m-tech"/><rect x="382" y="150" width="82" height="44" rx="8" class="m-tech"/>
+                </g>
+                <g class="m-text" text-anchor="middle">
+                  <text x="57" y="67">Membership</text><text x="179" y="67">Approval</text><text x="301" y="67">Allotment</text><text x="423" y="67">Transfer</text>
+                  <text x="57" y="177">CRM</text><text x="179" y="177">Caution</text><text x="301" y="177">Finance</text><text x="423" y="177">Intimation</text>
+                </g>
+              </svg>
+            </div>
+            <div class="project-body">
+              <p class="project-role">Functional Consultant</p>
+              <h3>DHA City Karachi: Odoo ERP Implementation</h3>
+              <p>Implementation and functional refinement of Odoo ERP processes, with primary involvement in Finance, CRM and Property Management.</p>
+              <ul class="tags">
+                <li>Finance</li><li>CRM</li><li>Property Management</li><li>Membership</li><li>Allotment</li><li>Transfer</li><li>Intimation</li><li>Property Caution</li>
+              </ul>
+              <button class="toggle" type="button" aria-expanded="false" aria-controls="proj-1"><span>View details</span><svg class="ico" aria-hidden="true"><use href="#i-chevron"/></svg></button>
+              <div class="expand" id="proj-1" data-open="false"><div>
+                <ul class="bullets">
+                  <li>Analysed and documented end-to-end workflows: membership registration and approval, membership-card processing, plot allocation, transfer scrutiny, finance hand-offs and departmental approval stages.</li>
+                  <li>Ran stakeholder discussions and process walkthroughs, converting business rules and operational feedback into functional requirements and development tasks.</li>
+                  <li>Coordinated customisation with developers, including workflow changes, approval logic, data validations, wizard-based re-allotment, document generation and printing requirements.</li>
+                  <li>Prepared UAT scenarios and sign-off documentation, ran pre-UAT testing, validated fixes and supported users during demonstrations and acceptance testing.</li>
+                  <li>Supported migration and validation of member, property and property-information data, and assisted with biometric-device integration testing.</li>
+                </ul>
+              </div></div>
+            </div>
+          </article>
+
+          <!-- 02 -->
+          <article class="project reveal">
+            <div class="project-visual" aria-hidden="true">
+              <span class="project-num">02</span>
+              <svg viewBox="0 0 480 240" class="mock" focusable="false">
+                <rect x="24" y="28" width="432" height="196" rx="10" class="m-panel"/>
+                <rect x="24" y="28" width="432" height="34" rx="10" class="m-head"/>
+                <g class="m-bar"><rect x="44" y="40" width="70" height="10" rx="3"/><rect x="170" y="40" width="54" height="10" rx="3"/><rect x="300" y="40" width="80" height="10" rx="3"/></g>
+                <g class="m-row">
+                  <rect x="24" y="86" width="432" height="30" class="m-hl"/>
+                  <rect x="44" y="96" width="60" height="9" rx="3" class="m-accfill"/><rect x="170" y="96" width="90" height="9" rx="3"/><rect x="300" y="96" width="40" height="9" rx="3"/><rect x="400" y="95" width="36" height="12" rx="6" class="m-techfill"/>
+                  <rect x="44" y="132" width="76" height="9" rx="3"/><rect x="170" y="132" width="66" height="9" rx="3"/><rect x="300" y="132" width="52" height="9" rx="3"/><rect x="400" y="131" width="36" height="12" rx="6" class="m-techfill"/>
+                  <rect x="44" y="168" width="52" height="9" rx="3"/><rect x="170" y="168" width="104" height="9" rx="3"/><rect x="300" y="168" width="34" height="9" rx="3"/><rect x="400" y="167" width="36" height="12" rx="6" class="m-techfill"/>
+                  <rect x="44" y="204" width="68" height="9" rx="3"/><rect x="170" y="204" width="78" height="9" rx="3"/><rect x="300" y="204" width="46" height="9" rx="3"/>
+                </g>
+              </svg>
+            </div>
+            <div class="project-body">
+              <p class="project-role">ERP Support</p>
+              <h3>NUST Qalam: Odoo ERP Support</h3>
+              <p>Support for the Qalam Odoo ERP environment used for student information, academic records and institutional workflows.</p>
+              <ul class="tags"><li>Odoo ERP</li><li>Academic workflows</li><li>Examination operations</li></ul>
+              <button class="toggle" type="button" aria-expanded="false" aria-controls="proj-2"><span>View details</span><svg class="ico" aria-hidden="true"><use href="#i-chevron"/></svg></button>
+              <div class="expand" id="proj-2" data-open="false"><div>
+                <ul class="bullets">
+                  <li>Worked with student information and academic records in a high-volume university setting.</li>
+                  <li>Coordinated examination operations while following institutional procedures and data-integrity requirements.</li>
+                  <li>Performed ERP data management, record verification and reporting support with university stakeholders.</li>
+                </ul>
+              </div></div>
+            </div>
+          </article>
+
+          <!-- 03 -->
+          <article class="project reveal">
+            <div class="project-visual" aria-hidden="true">
+              <span class="project-num">03</span>
+              <svg viewBox="0 0 480 240" class="mock" focusable="false">
+                <g class="m-panel-g">
+                  <rect x="24" y="28" width="132" height="196" rx="10" class="m-panel"/><rect x="174" y="28" width="132" height="196" rx="10" class="m-panel"/><rect x="324" y="28" width="132" height="196" rx="10" class="m-panel"/>
+                </g>
+                <g class="m-bar"><rect x="38" y="42" width="48" height="9" rx="3"/><rect x="188" y="42" width="60" height="9" rx="3"/><rect x="338" y="42" width="40" height="9" rx="3"/></g>
+                <g class="m-card">
+                  <rect x="38" y="66" width="104" height="38" rx="7"/><rect x="38" y="114" width="104" height="38" rx="7"/><rect x="38" y="162" width="104" height="38" rx="7"/>
+                  <rect x="188" y="66" width="104" height="38" rx="7" class="m-acc"/><rect x="188" y="114" width="104" height="38" rx="7"/>
+                  <rect x="338" y="66" width="104" height="38" rx="7" class="m-tech"/><rect x="338" y="114" width="104" height="38" rx="7"/>
+                </g>
+                <g class="m-bar"><rect x="48" y="80" width="60" height="7" rx="3"/><rect x="48" y="128" width="44" height="7" rx="3"/><rect x="48" y="176" width="70" height="7" rx="3"/><rect x="198" y="80" width="64" height="7" rx="3"/><rect x="198" y="128" width="50" height="7" rx="3"/><rect x="348" y="80" width="56" height="7" rx="3"/><rect x="348" y="128" width="66" height="7" rx="3"/></g>
+              </svg>
+            </div>
+            <div class="project-body">
+              <p class="project-role">Personal project</p>
+              <h3>Trackly: Task Management Application</h3>
+              <p>A personal application built around task management and CRUD workflows with a relational database behind it.</p>
+              <ul class="tags"><li>Python</li><li>Flask</li><li>PostgreSQL</li></ul>
+              <button class="toggle" type="button" aria-expanded="false" aria-controls="proj-3"><span>View details</span><svg class="ico" aria-hidden="true"><use href="#i-chevron"/></svg></button>
+              <div class="expand" id="proj-3" data-open="false"><div>
+                <ul class="bullets">
+                  <li>Create, read, update and delete operations for managing tasks.</li>
+                  <li>Flask application structure for a Python-based web application.</li>
+                  <li>Relational database integration with PostgreSQL.</li>
+                </ul>
+              </div></div>
+            </div>
+          </article>
+
+
+          <!-- 04 -->
+          <!--
+          <article class="project wide reveal">
+            <div class="project-visual" aria-hidden="true">
+              <span class="project-num">04</span>
+              <svg viewBox="0 0 480 240" class="mock" focusable="false">
+                <rect x="24" y="24" width="432" height="204" rx="10" class="m-panel"/>
+                <rect x="24" y="24" width="432" height="30" rx="10" class="m-head"/>
+                <g class="m-dots"><circle cx="44" cy="39" r="4"/><circle cx="60" cy="39" r="4"/><circle cx="76" cy="39" r="4"/></g>
+                <g class="m-bar"><rect x="44" y="70" width="60" height="9" rx="3"/><rect x="330" y="70" width="28" height="9" rx="3"/><rect x="368" y="70" width="28" height="9" rx="3"/><rect x="406" y="70" width="28" height="9" rx="3"/></g>
+                <rect x="44" y="94" width="392" height="56" rx="8" class="m-hl"/>
+                <g class="m-bar"><rect x="60" y="108" width="150" height="10" rx="3"/><rect x="60" y="126" width="96" height="8" rx="3"/></g>
+                <rect x="332" y="108" width="84" height="26" rx="7" class="m-accfill"/>
+                <g class="m-card"><rect x="44" y="164" width="124" height="48" rx="8"/><rect x="178" y="164" width="124" height="48" rx="8"/><rect x="312" y="164" width="124" height="48" rx="8"/></g>
+              </svg>
+            </div>
+
+            <div class="project-body">
+              <p class="project-role">Associate Software Engineer</p>
+              <h3>Web Application Development: My Keddai</h3>
+              <p>Collaborative web application development in a remote team, alongside functional testing and enhancements.</p>
+              <ul class="tags"><li>C#/.NET</li><li>React</li><li>Bootstrap</li></ul>
+              <button class="toggle" type="button" aria-expanded="false" aria-controls="proj-4"><span>View details</span><svg class="ico" aria-hidden="true"><use href="#i-chevron"/></svg></button>
+              <div class="expand" id="proj-4" data-open="false"><div>
+                <ul class="bullets">
+                  <li>Contributed to development using C#/.NET with React and Bootstrap on the front end.</li>
+                  <li>Assisted with functional testing and bug identification.</li>
+                  <li>Worked with the development team on application enhancements.</li>
+                </ul>
+              </div></div>
+            </div>
+          -->
+          </article>
+        </div>
+      </div>
+    </section>
+
+    
+    <!-- ============ G. EDUCATION ============ -->
+    <section id="education" class="section section-tight" aria-labelledby="education-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 id="education-title">Education</h2>
+        </div>
+        <article class="edu reveal">
+          <div>
+            <h3>BS Software Engineering</h3>
+            <p>Balochistan University of IT, Engineering &amp; Management Sciences (BUITEMS)</p>
+          </div>
+          <p class="edu-when">2017 - 2021<br><span>Quetta, Pakistan</span></p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ H. CONTACT ============ -->
+    <section id="contact" class="section contact" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div class="reveal">
+          <h2 id="contact-title">Let's Build Something Meaningful.</h2>
+          <p class="lede">If you're planning an ERP implementation, or want to talk about Odoo, business analysis or software, send me a message.</p>
+          <a class="btn btn-primary btn-lg" data-link="email" href="mailto:aqadeem5@gmail.com?subject=Hello%20Qadeem">
+            <svg class="ico" aria-hidden="true"><use href="#i-mail"/></svg> Send an email
+          </a>
+        </div>
+
+        <ul class="contact-list reveal">
+          <li><a data-link="email" href="mailto:aqadeem5@gmail.com?subject=Hello%20Qadeem"><svg class="ico" aria-hidden="true"><use href="#i-mail"/></svg><span><small>Email</small><b data-text="emaill">aqadeem5@gmail.com</b></span></a></li>
+          <li><a data-link="linkedinn" href="https://www.linkedin.com/in/qadeem-arif-603a141b7/" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-linkedin"/></svg><span><small>LinkedIn</small><b data-text="linkedinn">https://www.linkedin.com/in/qadeem-arif-603a141b7/</b></span></a></li>
+          <li><a data-link="githubb" href="https://github.com/iabdulqadeem" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-github"/></svg><span><small>GitHub</small><b data-text="githubb">https://github.com/iabdulqadeem</b></span></a></li>
+          <li class="static"><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg><span><small>Location</small><b>Quetta, Pakistan</b></span></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ I. FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="footer-name">Qadeem Arif</p>
+        <p class="footer-role">ERP Functional Consultant</p>
+      </div>
+      <ul class="social" aria-label="Social links">
+        <li><a data-link="email" href="mailto:aqadeem5@gmail.com" aria-label="Email"><svg class="ico" aria-hidden="true"><use href="#i-mail"/></svg></a></li>
+        <li><a data-link="linkedinn" href="https://www.linkedin.com/in/qadeem-arif-603a141b7/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg class="ico" aria-hidden="true"><use href="#i-linkedin"/></svg></a></li>
+        <li><a data-link="githubb" href="https://github.com/iabdulqadeem" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg class="ico" aria-hidden="true"><use href="#i-github"/></svg></a></li>
+      </ul>
+      <p class="footer-end"><span>&copy; <span id="year">2026</span> Qadeem Arif.</span> <a class="to-top" href="#home">Back to top <svg class="ico" aria-hidden="true"><use href="#i-up"/></svg></a></p>
+    </div>
+  </footer>
+
+  <button class="fab" id="back-to-top" type="button" aria-label="Back to top" hidden>
+    <svg class="ico" aria-hidden="true"><use href="#i-up"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
